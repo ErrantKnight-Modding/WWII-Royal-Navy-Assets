@@ -32,7 +32,14 @@ The mod is distributed as **two independent, OvGME-ready packages** so Core upda
 
 ## 📦 Installation
 
-### Players (OvGME / Open Mod Manager / JSGME — Recommended)
+### Players (Open Mod Manager — Auto-Updates via Network Repository, Recommended)
+1. In **Open Mod Manager (OMM)**, create/select a Channel targeting `%USERPROFILE%\Saved Games\DCS\`.
+2. Open the **Network Library** tab, click **+** (Add Repository), and enter:
+   - **Base address**: `https://raw.githubusercontent.com/ErrantKnight-Modding/WWII-Royal-Navy-Assets/main/`
+   - **Repository name**: `default`
+3. Refresh the repository, download **WWII Royal Navy Assets (`1.2.1`)** *(required)* and optionally **Historical Liveries (`1.1.0`)**, then switch to **Local Library** and click **Install**.
+
+### Players (OvGME / Open Mod Manager / JSGME — Manual ZIP Import)
 > *If upgrading from `v1.1.0` / `v1.2.0`, disable/remove and replace only the Core module — keep your existing `v1.1.0` Historical Liveries pack enabled.*  
 > *If upgrading from `v1.0.0`, remove your old `Saved Games\DCS\Mods\tech\WWII Royal Navy Assets` folder first.*
 1. Point your Mod Manager profile root directory to `%USERPROFILE%\Saved Games\DCS\`.
